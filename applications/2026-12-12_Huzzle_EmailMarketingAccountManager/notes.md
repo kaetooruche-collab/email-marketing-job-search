@@ -59,3 +59,9 @@ Owner reversed the "Email Marketing Manager" headline and the wording-as-supplie
 - Merged list-health and deliverability bullets (JD: deliverability, sender reputation) to stay on one page; lifecycle bullet shortened, same facts.
 - Still not claimed: client-facing/account management, multiple accounts, DTC/Shopify/agency, HubSpot, A/B testing, 3+ years, revenue figures, open/click rates.
 - Render check: 1 page A4, Liberation Sans regular/bold/italic, lowest text edge 795.6 pt (limit 806).
+
+## Update: owner summary restored, CMO reporting and volume counts removed
+- Summary is the owner's exact wording (now "DTC and eCommerce brands"). Owner-stated; its DTC/revenue-growth, Klaviyo track-record and client-communication claims are not backed by anything in the claims register or the Klaviyo account read on 2026-12-12 (certificate plus concept templates only). Be ready to discuss them at interview.
+- Removed on owner's instruction: CMO reporting (bullet and "Stakeholder Reporting" skill, replaced by "Retention Roadmapping"), and the campaign, email and contact counts (230 campaigns, 91,000+ emails, 85,000 contacts, 216 audited, 200+, 1,564 orphans, 481 leads, 41 lists, 750+ URLs).
+- Kept: rate and outcome facts (unsubscribe 0.6% to 0.2%, spam complaints under 0.02%, lead scoring 40 to 20, 11 lead-magnet sequences).
+- Render check: 1 page A4, Liberation Sans, lowest text edge 795.6 pt (limit 806).
