@@ -2,3 +2,6 @@
 # The portfolio is plain static files: no build step.
 [build]
   publish = "portfolio-site"
+  # The repo also receives unrelated commits (job-search records). Only rebuild
+  # when the site or this file changed; exit 0 means "skip this build".
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- portfolio-site netlify.toml"
