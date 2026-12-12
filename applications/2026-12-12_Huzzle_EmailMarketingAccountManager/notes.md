@@ -86,3 +86,6 @@ Kept the owner's structure and the strongest ideas; removed outcome clauses ("wh
 ## Update: becomes the standard portfolio CV
 Owner asked for this version to be the CV served by the portfolio's Download CV buttons (both link to assets/Kaeto-Oruche-CV.pdf). Copied to portfolio-site/assets/Kaeto-Oruche-CV.pdf and evidence/cv/cv-source.html. Live deploy to Netlify site kaeto-oruche-email-marketing (id 8248871a-463e-4e73-b4a1-7ea64c1c099d) is a separate step.
 Known inconsistency: the portfolio page copy still claims A/B testing (claim bank says not implemented) while this CV omits it.
+
+## Incident: SMOL carousel removed by my deploy, then restored
+The live portfolio (Netlify deploy 6b16b6af0df5650a8a8efa34, uploaded 2026-12-07 via API) contained the SMOL concept section (thumbnail reel, six case studies, six email previews in emails/preview/, thumbnails in assets/thumbs/). Those files were never in this repo. My CV deploy of the repo's older portfolio-site folder replaced the whole site and dropped them. Restored from the 7 Dec deploy into portfolio-site/ (index.html, assets/thumbs, emails/), with the new CV swapped in, so the repo now matches the live site.

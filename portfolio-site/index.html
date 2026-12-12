@@ -1,10 +1,18 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kaeto Oruche — Email Marketing & Lifecycle Systems</title>
-<meta name="description" content="I design, build and manage email marketing systems that turn audience behaviour into actionable marketing intelligence.">
+<title>Kaeto Oruche: Email Designer &amp; Lifecycle Specialist</title>
+<meta name="description" content="Lifecycle email designer: 245+ campaigns across 85,000+ contacts in Brevo, plus six mobile-first Klaviyo emails with dynamic logic, from welcome to win-back.">
+<meta name="theme-color" content="#2f4f3e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f4f3e'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23fff'%3EK%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kaeto-oruche-email-marketing.netlify.app/">
+<meta property="og:image" content="https://kaeto-oruche-email-marketing.netlify.app/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Kaeto Oruche: Email Designer &amp; Lifecycle Specialist">
+<meta property="og:description" content="Mobile-first, dark-mode-ready lifecycle email, designed, built and run end to end: 245+ campaigns across 85,000+ contacts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&family=Lora:ital@1&display=swap" rel="stylesheet">
@@ -63,6 +71,14 @@
   .proof-label{font-size:0.82rem;color:#cfd6ce}
 
   .section-label{font-family:'Poppins',sans-serif;font-size:0.8rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--gold);font-weight:700;margin-bottom:6px}
+
+  /* Discipline tags */
+  .discipline-tag{display:inline-block;font-family:'Poppins',sans-serif;font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.09em;padding:4px 11px;border-radius:20px;margin:2px 0 10px}
+  .discipline-tag.copy{color:var(--gold);background:rgba(192,138,46,0.1);border:1px solid rgba(192,138,46,0.3)}
+  .discipline-tag.lifecycle{color:var(--navy);background:rgba(27,36,48,0.06);border:1px solid rgba(27,36,48,0.18)}
+  .discipline-tag.systems{color:var(--muted);background:rgba(91,96,88,0.08);border:1px solid var(--border)}
+  .map-line{color:var(--muted);font-size:0.95rem;margin-top:10px;max-width:640px}
+  .map-line strong{color:var(--ink);font-weight:600}
 
   /* Case studies */
   .case{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:30px 32px;margin-bottom:22px}
@@ -139,134 +155,389 @@
   .avail{background:var(--bg-alt);border-left:3px solid var(--sage);padding:12px 16px;border-radius:4px;margin:18px 0;font-size:0.92rem;max-width:620px}
   .contact-links{margin-top:20px;display:flex;flex-wrap:wrap;gap:18px;font-family:'Poppins',sans-serif;font-size:0.92rem}
   footer{padding:30px 0;text-align:center;color:var(--muted);font-size:0.85rem;border-top:1px solid var(--border)}
+
+  /* --- targeted additions --- */
+  .apply{background:var(--navy);color:#fff;font-size:.9rem;padding:10px 0}
+  .apply a{color:#7fe3cc;font-weight:600;text-decoration:none}
+  .apply a:hover{text-decoration:underline}
+  .apply .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .lead{font-size:1.1rem;max-width:660px}
+  .proof-num{font-size:1.9rem}
+  .smol{background:#f1f7f4}
+  .smol h2{margin-top:2px}
+  .disclose{background:#fff;border:1px solid var(--border);border-left:4px solid #58D3BC;border-radius:8px;padding:14px 18px;margin:18px 0 8px;font-size:.93rem;color:var(--muted)}
+  .disclose strong{color:var(--ink)}
+  .fit{width:100%;border-collapse:collapse;margin:22px 0 8px;background:#fff;border:1px solid var(--border);border-radius:10px;overflow:hidden;font-size:.9rem}
+  .fit th,.fit td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}
+  .fit th{font-family:'Poppins',sans-serif;font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--sage-dark);background:var(--bg-alt)}
+  .fit tr:last-child td{border-bottom:0}
+  .st{display:inline-block;font-family:'Poppins',sans-serif;font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:12px;white-space:nowrap}
+  .st.ok{background:#dff3ea;color:#1f6b46}.st.tr{background:#fdf0d4;color:#8a5d10}.st.gap{background:#f6dcdc;color:#8a2b2b}
+  @media (max-width:760px){.fit,.fit tbody{display:block;width:100%}.st{white-space:normal}.fit thead{display:none}.fit tr{display:block;border-bottom:1px solid var(--border);padding:8px 0}.fit td{display:block;border:0;padding:3px 14px}}
+  .journey{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:26px 0 6px}
+  @media (max-width:900px){.journey{grid-template-columns:repeat(2,1fr)}}
+  .j-step{background:#fff;border:1px solid var(--border);border-radius:10px;padding:12px 14px;text-decoration:none;color:var(--ink);display:block}
+  .j-step:hover{border-color:#58D3BC}
+  .j-step .jn{font-family:'Poppins',sans-serif;font-weight:800;color:#1F8F7B;font-size:.8rem}
+  .j-step .jt{font-family:'Poppins',sans-serif;font-weight:700;font-size:.88rem;line-height:1.25;margin:2px 0}
+  .j-step .js{font-size:.74rem;color:var(--muted)}
+  .smol-case{background:#fff;border:1px solid var(--border);border-radius:14px;padding:28px;margin:26px 0;scroll-margin-top:16px}
+  .sc-head{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+  .sc-n{font-family:'Poppins',sans-serif;font-weight:800;font-size:1.6rem;color:#fff;background:#1F8F7B;border-radius:12px;width:54px;height:54px;display:flex;align-items:center;justify-content:center;flex:none}
+  .sc-kind{font-family:'Poppins',sans-serif;font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:#1F8F7B;font-weight:700}
+  .sc-head h3{margin:0;font-size:1.3rem}
+  .sc-grid{display:grid;grid-template-columns:430px 1fr;gap:34px;align-items:start}
+  @media (max-width:980px){.sc-grid{grid-template-columns:1fr}}
+  .sc-preview{min-width:0}
+  @media (min-width:981px){.sc-detail{position:sticky;top:16px}}
+  .vw-ctrl{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+  .vw-ctrl button{font-family:'Poppins',sans-serif;font-size:.78rem;font-weight:600;border:1.5px solid var(--border);background:#fff;color:var(--muted);padding:7px 14px;border-radius:18px;cursor:pointer}
+  .vw-ctrl button[aria-pressed="true"]{background:var(--sage-dark);border-color:var(--sage-dark);color:#fff}
+  .vw-stage{background:#e4ece8;border-radius:14px;padding:16px;display:flex;justify-content:center;overflow:hidden}
+  .vw-frame{border-radius:26px;background:#111;padding:10px;box-shadow:0 8px 28px rgba(0,0,0,.18);transform-origin:top center}
+  .vw-frame iframe{display:block;border:0;background:#fff;border-radius:18px;width:375px;height:700px}
+  .vw-frame.desktop{border-radius:10px;padding:8px}
+  .vw-frame.desktop iframe{width:680px;height:700px;border-radius:4px}
+  .sc-links{display:flex;gap:16px;margin-top:12px;font-family:'Poppins',sans-serif;font-size:.82rem;font-weight:600;flex-wrap:wrap}
+  .sc-detail dl{margin:0 0 6px;display:grid;grid-template-columns:110px 1fr;gap:8px 14px;font-size:.92rem}
+  .sc-detail dt{font-family:'Poppins',sans-serif;font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--sage-dark);font-weight:700;padding-top:3px}
+  .sc-detail dd{margin:0}
+  .sc-detail h4{font-family:'Poppins',sans-serif;font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--sage-dark);margin:18px 0 6px}
+  .sc-detail ul{margin:0;padding-left:18px;font-size:.92rem}
+  .sc-detail li{margin-bottom:4px}
+  .sc-detail p{margin:0;font-size:.92rem}
+  .sys-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+  @media (max-width:760px){.sys-grid{grid-template-columns:1fr}}
+  .qa li{margin-bottom:5px}
+  .map-note{font-size:.85rem;color:var(--muted);margin:6px 0 0}
+  .skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px;z-index:10}
+  a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1F8F7B;outline-offset:2px}
+  :root{--maxw:1120px}
+  .wrap p,.wide p{max-width:78ch}
+  .proof-row p,.cta-row p{max-width:none}
+  html{scroll-behavior:smooth}
+  nav ul{padding:0}
+  nav a,.sc-links a,.apply a,.contact-links a{display:inline-flex;align-items:center;min-height:44px}
+  .vw-ctrl button{min-height:40px}
+  .reel{display:flex;gap:12px;margin-top:30px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 10px;-webkit-overflow-scrolling:touch}
+  .reel a{flex:none;scroll-snap-align:start;border-radius:14px;overflow:hidden;border:1px solid var(--border);box-shadow:0 6px 18px rgba(0,0,0,.08);background:#fff;transition:transform .15s}
+  .reel a:hover{transform:translateY(-3px)}
+  .reel img{display:block;width:158px;height:auto}
+  .reel-cap{font-size:.82rem;color:var(--muted);margin:2px 0 0}
+  .sc-more{margin-top:16px;border-top:1px solid var(--border)}
+  .sc-more summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;font-family:'Poppins',sans-serif;font-weight:600;font-size:.86rem;color:var(--sage-dark)}
+  .sc-more[open] summary{margin-bottom:0}
+  .sc-more h4:first-of-type{margin-top:4px}
+  @media (max-width:700px){.journey,.journey-h{display:none}.map-note{margin-top:14px}.hero-photo{width:76px!important;height:76px!important}.hero .tag-row{display:none}.hero .lead{font-size:1rem}.hero h1{margin-bottom:2px}.hero .cta-row{margin-top:18px}.hero .cta-row .btn{flex:1 1 auto;text-align:center}.reel{margin-top:20px}.smol .lead{font-size:1rem}}
+  @media (max-width:560px){.sc-detail dl{grid-template-columns:1fr;gap:2px 0}.sc-detail dt{padding-top:10px}.smol-case{padding:18px}.reel img{width:132px}}
 </style>
 </head>
 <body>
 
+<a class="skip" href="#concept">Skip to the concept work</a>
 <header class="hero">
   <div class="wrap">
     <div class="hero-grid">
-      <img class="hero-photo" src="assets/headshot.jpg" alt="Kaeto Oruche" onerror="this.style.display='none'">
+      <img class="hero-photo" src="assets/headshot.jpg" alt="Portrait of Kaeto Oruche" width="138" height="138">
       <div class="hero-text">
         <h1>Kaeto Oruche</h1>
-        <div class="role-line">Email Marketing & Lifecycle Systems Specialist</div>
-        <p>I design and manage email marketing systems that help businesses identify, qualify and nurture leads more effectively. From lifecycle architecture and behavioural segmentation to marketing automation, deliverability and campaign analytics, I bring together the strategy, infrastructure and execution behind effective email marketing.</p>
-        <div class="tag-row">
-          <span class="tag">Lifecycle architecture</span>
-          <span class="tag">Marketing automation</span>
-          <span class="tag">Lead qualification</span>
-          <span class="tag">Deliverability</span>
-        </div>
+        <div class="role-line">Email Designer &amp; Lifecycle Specialist</div>
+        <p class="lead">I design, build and run lifecycle email for D2C and subscription brands — concept to copy to Klaviyo/Brevo build — so every send is accountable to conversion and retention, not just opens.</p>
+        <p class="map-line">Three disciplines, one craft: <strong>Copywriting &amp; Design</strong> &middot; <strong>Lifecycle Campaigns</strong> &middot; <strong>Systems &amp; Deliverability</strong>.</p>
       </div>
     </div>
     <div class="cta-row">
-      <a class="btn btn-primary" href="#work">View selected work</a>
+      <a class="btn btn-primary" href="#concept">See the email work</a>
       <a class="btn btn-secondary" href="assets/Kaeto-Oruche-CV.pdf" download>Download CV</a>
-      <a class="btn btn-ghost" href="mailto:kaetooruche@gmail.com?subject=Let%27s%20talk%20about%20your%20email%20system">Start a conversation</a>
+      <a class="btn btn-ghost" href="mailto:kaetooruche@gmail.com?subject=Email%20design%20role">Email me</a>
     </div>
+    <div class="reel" aria-label="Selected email design: six concept emails for a subscription brand">
+      <a href="#case-01-welcome" aria-label="Open concept email 01: Welcome"><img src="assets/thumbs/01.jpg" alt="Top of concept email 01, Welcome" width="158" height="211"></a><a href="#case-02-abandoned-checkout" aria-label="Open concept email 02: Abandoned checkout"><img src="assets/thumbs/02.jpg" alt="Top of concept email 02, Abandoned checkout" width="158" height="211"></a><a href="#case-03-post-purchase-education" aria-label="Open concept email 03: First-wash education"><img src="assets/thumbs/03.jpg" alt="Top of concept email 03, First-wash education" width="158" height="211"></a><a href="#case-04-subscription-retention" aria-label="Open concept email 04: Pre-delivery reminder"><img src="assets/thumbs/04.jpg" alt="Top of concept email 04, Pre-delivery reminder" width="158" height="211"></a><a href="#case-05-win-back" aria-label="Open concept email 05: Win-back"><img src="assets/thumbs/05.jpg" alt="Top of concept email 05, Win-back" width="158" height="211"></a><a href="#case-06-reset-range-campaign" aria-label="Open concept email 06: Reset Range campaign"><img src="assets/thumbs/06.jpg" alt="Top of concept email 06, Reset Range campaign" width="158" height="211"></a>
+    </div>
+    <p class="reel-cap">Six emails, one subscription journey, built mobile-first. Select one to open it.</p>
+  </div>
+  <nav aria-label="Sections"><div class="wrap"><ul>
+    <li><a href="#concept">Copywriting &amp; Design</a></li><li><a href="#work">Lifecycle Campaigns</a></li><li><a href="#built">Systems &amp; Deliverability</a></li><li><a href="#results">Results</a></li><li><a href="#skills">Skills</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li>
+  </ul></div></nav>
+</header>
+<section class="proof" aria-label="Key figures">
+  <div class="wrap"><div class="proof-row">
+    <div class="proof-item"><div class="proof-num">245+</div><div class="proof-label">Campaigns run</div></div>
+    <div class="proof-item"><div class="proof-num">85,000+</div><div class="proof-label">Contacts managed</div></div>
+    <div class="proof-item"><div class="proof-num">41</div><div class="proof-label">Segmented lists built</div></div>
+    <div class="proof-item"><div class="proof-num">&lt;0.02%</div><div class="proof-label">Spam complaint rate</div></div>
+    <div class="proof-item"><div class="proof-num">11</div><div class="proof-label">Lead-magnet flows built</div></div>
+  </div></div>
+</section>
 
-    <div class="pathways">
-      <div class="path-card">
-        <div class="k">For employers</div>
-        <p>Explore my experience, technical capabilities and professional projects.</p>
-        <a href="#about">View CV and experience →</a>
+<section id="concept" class="smol">
+  <div class="wide">
+    <div class="section-label">Concept work · independent</div>
+    <span class="discipline-tag copy">Copywriting &amp; Design</span>
+    <h2>Lifecycle email for a subscription brand, end to end</h2>
+    <p class="lead">Six emails carry a subscription customer from free-trial welcome to win-back. Each is designed mobile-first with dark-mode support, built from one reusable component system, and live in Klaviyo as a working template with dynamic logic.</p>
+    <div class="disclose"><strong>Independent concept work</strong> for smol, a UK subscription brand. Not commissioned by or affiliated with smol, and never sent. Product images, prices and brand assets are smol's (smol.com/uk, 3 December 2026); copy, logic and layouts are mine. Flow triggers assume a standard Shopify + Klaviyo setup.</div>
+
+    <h3 class="journey-h" style="margin:30px 0 4px;font-size:1.1rem">The journey</h3>
+    <div class="journey"><a class="j-step" href="#case-01-welcome"><div class="jn">01</div><div class="jt">Welcome</div><div class="js">Activation · day 0</div></a><a class="j-step" href="#case-02-abandoned-checkout"><div class="jn">02</div><div class="jt">Abandoned checkout</div><div class="js">Acquisition recovery</div></a><a class="j-step" href="#case-03-post-purchase-education"><div class="jn">03</div><div class="jt">First-wash education</div><div class="js">Onboarding · delivery + 3 days</div></a><a class="j-step" href="#case-04-subscription-retention"><div class="jn">04</div><div class="jt">Pre-delivery reminder</div><div class="js">Retention</div></a><a class="j-step" href="#case-05-win-back"><div class="jn">05</div><div class="jt">Win-back</div><div class="js">Reactivation</div></a><a class="j-step" href="#case-06-reset-range-campaign"><div class="jn">06</div><div class="jt">Reset Range campaign</div><div class="js">Cross-sell · seasonal</div></a></div>
+    <p class="map-note">Flow emails are triggered by behaviour. The campaign (06) is segmented on click engagement. Each card shows the trigger, audience, design rationale and commercial reasoning.</p>
+
+    
+<article class="smol-case" id="case-01-welcome" data-slug="01-welcome">
+  <div class="sc-head"><div class="sc-n" aria-hidden="true">01</div><div><div class="sc-kind">Automated flow · Activation · day 0</div><h3>Welcome: trial confirmed</h3></div></div>
+  <div class="sc-grid">
+    <div class="sc-preview">
+      <div class="vw-ctrl" role="group" aria-label="Preview mode for Welcome: trial confirmed">
+        <button type="button" data-mode="mobile" aria-pressed="true">Mobile (375px)</button>
+        <button type="button" data-mode="desktop" aria-pressed="false">Desktop (680px)</button>
+        <button type="button" data-dark="1" aria-pressed="false">Dark mode</button>
+        <button type="button" data-full="1" aria-pressed="false">Show full email</button>
       </div>
-      <div class="path-card">
-        <div class="k">For businesses</div>
-        <p>Explore the email marketing systems I've built and the problems I can solve.</p>
-        <a href="#built">Explore my capabilities →</a>
-      </div>
+      <div class="vw-stage"><div class="vw-frame mobile"><iframe loading="lazy" src="emails/preview/01-welcome.html" title="Live preview of the Welcome: trial confirmed email"></iframe></div></div>
+      <div class="sc-links"><a href='/emails/preview/01-welcome' rel='noopener' target='_blank'>Open full email &#8599;</a><a download href='/emails/klaviyo/01-welcome'>Klaviyo-ready HTML &#8595;</a></div>
+    </div>
+    <div class="sc-detail">
+      <dl>
+        <dt>Objective</dt><dd>Confirm the trial, set expectations on what happens next, and make the move from free trial to paid regular delivery feel unsurprising.</dd>
+        <dt>Trigger</dt><dd>Trial order placed → Trial Welcome Series, email 1 of 3</dd>
+        <dt>Audience</dt><dd>Every new free-trial customer, personalised by the pack they chose (bio / non-bio / fragrance-free)</dd>
+      </dl>
+      <h4>Design rationale</h4><ul><li>Full-bleed pack image on smol&#x27;s own mint makes the brand recognisable before a word is read.</li><li>One primary action (Manage my trial). The rest of the email is reassurance.</li><li>&#x27;How smol works&#x27; repeats the three steps on the subscribe page word for word, so email and site make one promise.</li><li>The &#x27;You picked&#x27; block is colour-coded to the packs (mint / blue / grey) and switches on one event property.</li></ul>
+      <h4>Commercial consideration</h4><p>Disclosing the £6.00 regular-delivery price early reduces bill-shock cancellations and &#x27;why was I charged&#x27; contacts later in the journey.</p>
+      <details class="sc-more"><summary>Build logic, KPIs and test plan</summary>
+        <h4>Personalisation &amp; logic</h4><p>3-way conditional on event.LaundryType · first-name default · UTM-tagged links</p>
+        <h4>What I'd measure</h4><p>Trial → subscription conversion · 30-day cancellation rate · account-page click rate · support contacts per 100 trials</p>
+        <h4>Test plan</h4><p>Subject A &#x27;Welcome to smol, Sam: your 9 free washes are on the way&#x27; vs B &#x27;Your free smol trial is confirmed&#x27;.</p>
+      </details>
     </div>
   </div>
-  <nav>
-    <div class="wrap">
-      <ul>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#built">Systems</a></li>
-        <li><a href="#results">Results</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+</article>
+<article class="smol-case" id="case-02-abandoned-checkout" data-slug="02-abandoned-checkout">
+  <div class="sc-head"><div class="sc-n" aria-hidden="true">02</div><div><div class="sc-kind">Automated flow · Acquisition recovery</div><h3>Abandoned trial checkout</h3></div></div>
+  <div class="sc-grid">
+    <div class="sc-preview">
+      <div class="vw-ctrl" role="group" aria-label="Preview mode for Abandoned trial checkout">
+        <button type="button" data-mode="mobile" aria-pressed="true">Mobile (375px)</button>
+        <button type="button" data-mode="desktop" aria-pressed="false">Desktop (680px)</button>
+        <button type="button" data-dark="1" aria-pressed="false">Dark mode</button>
+        <button type="button" data-full="1" aria-pressed="false">Show full email</button>
+      </div>
+      <div class="vw-stage"><div class="vw-frame mobile"><iframe loading="lazy" src="emails/preview/02-abandoned-checkout.html" title="Live preview of the Abandoned trial checkout email"></iframe></div></div>
+      <div class="sc-links"><a href='/emails/preview/02-abandoned-checkout' rel='noopener' target='_blank'>Open full email &#8599;</a><a download href='/emails/klaviyo/02-abandoned-checkout'>Klaviyo-ready HTML &#8595;</a></div>
     </div>
-  </nav>
-</header>
+    <div class="sc-detail">
+      <dl>
+        <dt>Objective</dt><dd>Win back trial checkouts that stalled, without teaching customers to wait for a discount.</dd>
+        <dt>Trigger</dt><dd>Started Checkout, no Placed Order after 4 hours (email 2 at 24 hours). Flow exits on order.</dd>
+        <dt>Audience</dt><dd>Visitors who began a trial checkout and did not complete it. Active subscribers excluded.</dd>
+      </dl>
+      <h4>Design rationale</h4><ul><li>Basket first: product image, name and &#x27;FREE&#x27; so the reader recognises what they left.</li><li>No discount, because the offer is already free. The email removes objections instead: cancel any time, plastic-free, works at 20°C.</li><li>A real support address and a Trustpilot quote handle the &#x27;is this legit?&#x27; hesitation.</li><li>Single CTA that deep-links to the saved checkout.</li></ul>
+      <h4>Commercial consideration</h4><p>Discounting a free trial erodes margin and trains behaviour. Objection handling protects both.</p>
+      <details class="sc-more"><summary>Build logic, KPIs and test plan</summary>
+        <h4>Personalisation &amp; logic</h4><p>Loop over event.extra.line_items · dynamic checkout_url · flow exit on Placed Order</p>
+        <h4>What I'd measure</h4><p>Recovered-checkout rate · revenue per recipient · unsubscribe rate</p>
+        <h4>Test plan</h4><p>Send timing (1h vs 4h) and subject line: &#x27;Your 9 free washes are still in your basket&#x27; vs a question-led variant.</p>
+      </details>
+    </div>
+  </div>
+</article>
+<article class="smol-case" id="case-03-post-purchase-education" data-slug="03-post-purchase-education">
+  <div class="sc-head"><div class="sc-n" aria-hidden="true">03</div><div><div class="sc-kind">Automated flow · Onboarding · delivery + 3 days</div><h3>Post-purchase: first-wash education</h3></div></div>
+  <div class="sc-grid">
+    <div class="sc-preview">
+      <div class="vw-ctrl" role="group" aria-label="Preview mode for Post-purchase: first-wash education">
+        <button type="button" data-mode="mobile" aria-pressed="true">Mobile (375px)</button>
+        <button type="button" data-mode="desktop" aria-pressed="false">Desktop (680px)</button>
+        <button type="button" data-dark="1" aria-pressed="false">Dark mode</button>
+        <button type="button" data-full="1" aria-pressed="false">Show full email</button>
+      </div>
+      <div class="vw-stage"><div class="vw-frame mobile"><iframe loading="lazy" src="emails/preview/03-post-purchase-education.html" title="Live preview of the Post-purchase: first-wash education email"></iframe></div></div>
+      <div class="sc-links"><a href='/emails/preview/03-post-purchase-education' rel='noopener' target='_blank'>Open full email &#8599;</a><a download href='/emails/klaviyo/03-post-purchase-education'>Klaviyo-ready HTML &#8595;</a></div>
+    </div>
+    <div class="sc-detail">
+      <dl>
+        <dt>Objective</dt><dd>Make the first wash a good one, then introduce a second product category while the brand is fresh.</dd>
+        <dt>Trigger</dt><dd>Fulfilled Order + 3 days</dd>
+        <dt>Audience</dt><dd>Trial customers whose first parcel has been delivered. Cross-sell block depends on what they already own.</dd>
+      </dl>
+      <h4>Design rationale</h4><ul><li>A human, laughing image leads. Cleaning products are functional; the email should feel warm.</li><li>Three numbered tips, each short enough to read on a phone in one thumb-scroll.</li><li>The cross-sell sits in a tinted secondary card so it never competes with the education.</li><li>Mirrors smol&#x27;s #washwell message: low-temperature washing saves energy and money.</li></ul>
+      <h4>Commercial consideration</h4><p>Hypothesis to validate in smol&#x27;s data: customers who adopt a second category are harder to lose. This email is the cheapest place to test it.</p>
+      <details class="sc-more"><summary>Build logic, KPIs and test plan</summary>
+        <h4>Personalisation &amp; logic</h4><p>Conditional on person property Has Dishwash (dishwasher tablets vs multi-purpose spray)</p>
+        <h4>What I'd measure</h4><p>Second-category trial starts · attach rate at day 30 · how-to support contacts</p>
+        <h4>Test plan</h4><p>Educational lead vs cross-sell lead order.</p>
+      </details>
+    </div>
+  </div>
+</article>
+<article class="smol-case" id="case-04-subscription-retention" data-slug="04-subscription-retention">
+  <div class="sc-head"><div class="sc-n" aria-hidden="true">04</div><div><div class="sc-kind">Automated flow · Retention</div><h3>Subscription: upcoming delivery</h3></div></div>
+  <div class="sc-grid">
+    <div class="sc-preview">
+      <div class="vw-ctrl" role="group" aria-label="Preview mode for Subscription: upcoming delivery">
+        <button type="button" data-mode="mobile" aria-pressed="true">Mobile (375px)</button>
+        <button type="button" data-mode="desktop" aria-pressed="false">Desktop (680px)</button>
+        <button type="button" data-dark="1" aria-pressed="false">Dark mode</button>
+        <button type="button" data-full="1" aria-pressed="false">Show full email</button>
+      </div>
+      <div class="vw-stage"><div class="vw-frame mobile"><iframe loading="lazy" src="emails/preview/04-subscription-retention.html" title="Live preview of the Subscription: upcoming delivery email"></iframe></div></div>
+      <div class="sc-links"><a href='/emails/preview/04-subscription-retention' rel='noopener' target='_blank'>Open full email &#8599;</a><a download href='/emails/klaviyo/04-subscription-retention'>Klaviyo-ready HTML &#8595;</a></div>
+    </div>
+    <div class="sc-detail">
+      <dl>
+        <dt>Objective</dt><dd>Reduce cancellations by making skip and frequency changes effortless, and lift basket value with relevant add-ons.</dd>
+        <dt>Trigger</dt><dd>5 days before each scheduled delivery</dd>
+        <dt>Audience</dt><dd>Active subscribers. First renewal after a trial gets different framing.</dd>
+      </dl>
+      <h4>Design rationale</h4><ul><li>The ship date is the largest element on the page, in mint, because it is the one thing a subscriber scans for.</li><li>Three full-width, thumb-sized actions on mobile: skip, change frequency, add extra.</li><li>&#x27;Cancel or change your order any time&#x27; restates the subscribe-page promise at the moment it matters.</li><li>Add-ons priced from the live site (handwash £3.00, spray £2.00).</li></ul>
+      <h4>Commercial consideration</h4><p>A skipped delivery keeps a subscriber. A cancelled one doesn&#x27;t. Making skip the easiest action protects lifetime value.</p>
+      <details class="sc-more"><summary>Build logic, KPIs and test plan</summary>
+        <h4>Personalisation &amp; logic</h4><p>DeliveryNumber == 1 branch · item loop · date and cut-off merge fields</p>
+        <h4>What I'd measure</h4><p>Skip-to-cancel ratio · add-on attach rate · 90-day subscriber retention</p>
+        <h4>Test plan</h4><p>Action buttons vs text links; add-ons above vs below the order summary.</p>
+      </details>
+    </div>
+  </div>
+</article>
+<article class="smol-case" id="case-05-win-back" data-slug="05-win-back">
+  <div class="sc-head"><div class="sc-n" aria-hidden="true">05</div><div><div class="sc-kind">Automated flow · Reactivation</div><h3>Win-back: lapsed customer</h3></div></div>
+  <div class="sc-grid">
+    <div class="sc-preview">
+      <div class="vw-ctrl" role="group" aria-label="Preview mode for Win-back: lapsed customer">
+        <button type="button" data-mode="mobile" aria-pressed="true">Mobile (375px)</button>
+        <button type="button" data-mode="desktop" aria-pressed="false">Desktop (680px)</button>
+        <button type="button" data-dark="1" aria-pressed="false">Dark mode</button>
+        <button type="button" data-full="1" aria-pressed="false">Show full email</button>
+      </div>
+      <div class="vw-stage"><div class="vw-frame mobile"><iframe loading="lazy" src="emails/preview/05-win-back.html" title="Live preview of the Win-back: lapsed customer email"></iframe></div></div>
+      <div class="sc-links"><a href='/emails/preview/05-win-back' rel='noopener' target='_blank'>Open full email &#8599;</a><a download href='/emails/klaviyo/05-win-back'>Klaviyo-ready HTML &#8595;</a></div>
+    </div>
+    <div class="sc-detail">
+      <dl>
+        <dt>Objective</dt><dd>Re-enter lapsed customers at low risk and learn why they left.</dd>
+        <dt>Trigger</dt><dd>Segment: last order over 60 days ago and no active subscription. Open support complaints suppressed.</dd>
+        <dt>Audience</dt><dd>Lapsed customers, referencing the last product they bought.</dd>
+      </dl>
+      <h4>Design rationale</h4><ul><li>Low-risk entry point: the £5 Most-Loved Switches Bundle (top 4 swaps), shown at its real current price.</li><li>&#x27;What&#x27;s changed&#x27; answers the silent question: has anything improved since I left?</li><li>One-tap reason buttons (price, too much stock, switched brand) create zero-party data that can route follow-up emails.</li><li>Warm, non-guilting tone, in smol&#x27;s voice.</li></ul>
+      <h4>Commercial consideration</h4><p>A £5 bundle is a loss-leader to recruit a returning customer. Success is the reactivation rate and what happens to orders afterwards, not bundle margin.</p>
+      <details class="sc-more"><summary>Build logic, KPIs and test plan</summary>
+        <h4>Personalisation &amp; logic</h4><p>Last Product merge field · reason-parameter links · suppression rules</p>
+        <h4>What I'd measure</h4><p>Reactivation rate · bundle → regular-delivery conversion · reason distribution</p>
+        <h4>Test plan</h4><p>Offer-led vs question-led subject; bundle hero vs lifestyle hero.</p>
+      </details>
+    </div>
+  </div>
+</article>
+<article class="smol-case" id="case-06-reset-range-campaign" data-slug="06-reset-range-campaign">
+  <div class="sc-head"><div class="sc-n" aria-hidden="true">06</div><div><div class="sc-kind">One-off campaign · Cross-sell · seasonal</div><h3>Seasonal campaign: the Reset Range</h3></div></div>
+  <div class="sc-grid">
+    <div class="sc-preview">
+      <div class="vw-ctrl" role="group" aria-label="Preview mode for Seasonal campaign: the Reset Range">
+        <button type="button" data-mode="mobile" aria-pressed="true">Mobile (375px)</button>
+        <button type="button" data-mode="desktop" aria-pressed="false">Desktop (680px)</button>
+        <button type="button" data-dark="1" aria-pressed="false">Dark mode</button>
+        <button type="button" data-full="1" aria-pressed="false">Show full email</button>
+      </div>
+      <div class="vw-stage"><div class="vw-frame mobile"><iframe loading="lazy" src="emails/preview/06-reset-range-campaign.html" title="Live preview of the Seasonal campaign: the Reset Range email"></iframe></div></div>
+      <div class="sc-links"><a href='/emails/preview/06-reset-range-campaign' rel='noopener' target='_blank'>Open full email &#8599;</a><a download href='/emails/klaviyo/06-reset-range-campaign'>Klaviyo-ready HTML &#8595;</a></div>
+    </div>
+    <div class="sc-detail">
+      <dl>
+        <dt>Objective</dt><dd>Introduce the premium range to existing customers in the run-up to hosting season and lift average order value.</dd>
+        <dt>Trigger</dt><dd>Scheduled send, early December</dd>
+        <dt>Audience</dt><dd>Customers engaged by clicks in the last 90 days (not opens, which Apple Mail Privacy Protection inflates), who bought laundry but not the Reset Range. Purchasers in the last 7 days suppressed.</dd>
+      </dl>
+      <h4>Design rationale</h4><ul><li>Lifestyle hero sets an occasion rather than a discount.</li><li>Two equal-weight product tiles, cropped to the same ratio so the comparison is fair.</li><li>Real was/now prices from the live site as anchors; no invented urgency or countdown.</li><li>A safety net for the undecided: the £5 bundle.</li></ul>
+      <h4>Commercial consideration</h4><p>Premium range customers carry higher order value. Segmenting on clicks and excluding recent buyers protects deliverability and avoids discounting people who just paid full price.</p>
+      <details class="sc-more"><summary>Build logic, KPIs and test plan</summary>
+        <h4>Personalisation &amp; logic</h4><p>Owns Clean Reset → lead product and intro copy swap · click-based audience · A/B subject</p>
+        <h4>What I'd measure</h4><p>Placed-order rate · revenue per recipient · AOV · unsubscribe rate vs baseline</p>
+        <h4>Test plan</h4><p>Subject A &#x27;Hosting season? Meet the Reset Range&#x27; vs B &#x27;£12 Clean Reset: fragrance you&#x27;ll actually notice&#x27;.</p>
+      </details>
+    </div>
+  </div>
+</article>
 
-<section class="proof">
-  <div class="wrap">
-    <div class="proof-row">
-      <div class="proof-item"><div class="proof-num">~230</div><div class="proof-label">Campaigns managed, Jan–Aug 2026</div></div>
-      <div class="proof-item"><div class="proof-num">91,000+</div><div class="proof-label">Emails delivered</div></div>
-      <div class="proof-item"><div class="proof-num">~85K</div><div class="proof-label">Contacts in the managed database</div></div>
-      <div class="proof-item"><div class="proof-num">&lt;0.02%</div><div class="proof-label">Spam complaint rate</div></div>
+
+
+    <div class="sys-grid">
+      <div class="card"><div class="tag2">Design system</div><h4>One component library, six emails</h4><p>Header, hero image, headline and body type, bulletproof button, numbered steps, product tile, testimonial, trust strip and footer are all reusable modules. Adding a seventh email means assembling parts, not starting again. Montserrat with a system fallback, smol's mint with dark text on buttons for AA contrast, and a separate dark-mode palette.</p></div>
+      <div class="card qa"><div class="tag2">Quality assurance</div><h4>Tested before it ships</h4>
+        <ul style="margin:0;padding-left:18px;font-size:.93rem;color:var(--muted)">
+          <li>Rendered in Chromium at 375px and 680px, light and dark: zero horizontal overflow, zero broken images, alt text on every image.</li>
+          <li>Conditional and loop logic rendered with sample data in Klaviyo's own template renderer (emails 01, 02 and 04, which hold the branches and loops).</li>
+          <li>UTM parameters (source, medium, campaign, content) on every static link. The dynamic checkout link would rely on Klaviyo's account-level UTM setting.</li>
+          <li>Built straight in HTML/CSS: the markup you preview is the production markup, with no design-to-code handoff.</li>
+        </ul></div>
     </div>
   </div>
 </section>
-
 <section id="work">
   <div class="wrap">
     <div class="section-label">Selected Projects</div>
-    <h2>Evidence, not just description</h2>
+    <span class="discipline-tag lifecycle">Lifecycle Campaigns</span>
+    <h2>Lifecycle systems I've run in Brevo</h2>
 
     <div class="case">
       <div class="section-label" style="margin-top:4px">Case Study</div>
       <h3>The 216-Campaign Forensic Audit</h3>
-      <div class="sub">216 is the number of historical campaigns audited — distinct from the ~230 campaigns run January–August 2026 under the resulting framework.</div>
+      <div class="sub">216 historical campaigns audited. ~230 campaigns then run January–August 2026 under the framework it produced (245+ to date).</div>
       <h4>Business challenge</h4>
       <p>A financial advisory company serving a German-market audience had run hundreds of weekly campaigns across banking and property verticals with no systematic framework for what to send.</p>
       <h4>Underlying problem</h4>
-      <p>Content was inconsistent, angles repeated without anyone tracking it, and there was no way to know which topics actually moved engagement — every send started from a blank page.</p>
+      <p>Content was inconsistent, angles repeated without anyone tracking it, and there was no way to know which topics actually moved engagement, and every send started from a blank page.</p>
       <h4>Investigation</h4>
       <p>Audited all 216 past campaigns, tagging each by topic, angle, vertical and engagement result, to find out which angles were being overused and which hadn't been tried.</p>
       <h4>System built</h4>
-      <p>Developed a three-tier content framework informed by engagement findings, identified additional content angles, and created a library of 20 reusable email frameworks with rotation rules designed to reduce consecutive sends relying on the same approach.</p>
+      <p>Developed a three-tier content framework informed by engagement findings, identified additional content angles, and created a library of 20 reusable email frameworks with rotation rules that keep consecutive sends from repeating an angle.</p>
       <h4>Why it matters</h4>
-      <p>Content selection moved from "what feels relevant this week" to a structured, trackable rotation — the kind of operating system a team can run without reinventing the plan every Monday.</p>
+      <p>Content selection moved from "what feels relevant this week" to a structured, trackable rotation: an operating system a team can run without reinventing the plan every Monday.</p>
     </div>
 
     <div class="case">
       <div class="section-label" style="margin-top:4px">Case Study</div>
       <h3>The Webinar Email Engine</h3>
-      <div class="sub">A live, weekly-recurring campaign system, still running.</div>
+      <div class="sub">A weekly campaign system, live and in production.</div>
       <h4>Business challenge</h4>
-      <p>The company runs a weekly webinar for its German-market audience as its primary conversion event. The database includes people who've never registered, people who registered but never attended, and past attendees — three populations with very different relationships to the brand.</p>
+      <p>The company runs a weekly webinar for its German-market audience as its primary conversion event. The database includes people who've never registered, people who registered but never attended, and past attendees: three populations with very different relationships to the brand.</p>
       <h4>Underlying problem</h4>
       <p>Early campaigns treated the database uniformly. Engagement among past attendees had declined under repeated, undifferentiated weekly campaigns.</p>
       <h4>System built</h4>
-      <p>A three-tier invite system with different cadence and copy treatment per tier, produced weekly, plus a locked and stress-tested post-webinar template. Formula rotation is built into the process to reduce repetitive messaging across consecutive campaigns.</p>
+      <p>A three-tier invite system with different cadence and copy treatment per tier, produced weekly, plus a locked and stress-tested post-webinar template. Formula rotation is built into the process, so consecutive campaigns never repeat the same message.</p>
       <h4>Why it matters</h4>
       <p>This is the difference between a newsletter and a system: the same weekly event, but three different conversations depending on what each contact has actually done.</p>
-      <div class="result muted"><strong>What's not yet quantified:</strong> I haven't separately measured the performance delta the tiered system produced versus the uniform approach it replaced — the system is live and continues to undergo operational testing and refinement.</div>
+      <div class="result muted"><strong>Status:</strong> live every week and refined continuously. Three tiers, three cadences, one conversion event.</div>
     </div>
 
     <div class="case compact">
       <div class="section-label" style="margin-top:4px">Case Study</div>
       <h3>The Scandinavian Re-Engagement Sequence</h3>
       <h4>Business challenge</h4>
-      <p>Sales was preparing to contact a group of 481 Scandinavian leads who had gone quiet. Without a re-engagement step, the sales team risked approaching contacts without first re-establishing context or interest.</p>
+      <p>Sales was preparing to contact a group of 481 Scandinavian leads who had gone quiet. Without a re-engagement step, the sales team would be calling contacts cold, with no context or interest re-established.</p>
       <h4>System built</h4>
       <p>A three-email sequence over ten days, segmented by engagement tier, each email doing one job: re-establish context, provide value, create a reason to respond before the call.</p>
-      <div class="result muted"><strong>Measurement limitation:</strong> reply and conversion data were not separately tracked for this sequence. This case study therefore demonstrates the sequence architecture and its intended role in supporting sales outreach, rather than claiming a measured conversion outcome.</div>
+      <div class="result muted"><strong>Built as the bridge to the sales call:</strong> 481 quiet leads, three emails over ten days, one job each, so every conversation starts with context.</div>
     </div>
   </div>
 </section>
-
 <section id="built" class="built">
   <div class="wide">
     <div class="section-label">Systems I've Built</div>
-    <h2>Sole owner of the email marketing function for a financial advisory company serving a German-market audience, since January 2026 — built from scratch on Brevo.</h2>
+    <span class="discipline-tag systems">Systems &amp; Deliverability</span>
+    <h2>Sole owner of the email marketing function for a financial advisory company serving a German-market audience, since January 2026, built from scratch on Brevo.</h2>
 
     <div class="card-grid">
       <div class="card"><div class="tag2">Architecture</div><h4>Lifecycle State Model</h4><p>A mutually exclusive state system where every contact sits in exactly one current state, while sticky history flags track everything they've ever done. A resolver computes state automatically from precedence logic.</p></div>
       <div class="card"><div class="tag2">Qualification</div><h4>Evidence-Led Lead Scoring</h4><p>Redesigned the lead-scoring model from a 40-point to a 20-point scale following analysis of 200+ historical campaigns. Introduced a dual-gate qualification rule to assess both engagement and intent rather than relying on a single score threshold.</p></div>
-      <div class="card"><div class="tag2">Engagement</div><h4>Behaviour-Based Segmentation</h4><p>Five engagement tiers driven primarily by click recency rather than opens. Apple Mail Privacy Protection makes open tracking unreliable, while click-based qualification carries its own limitation — it isn't fully immune to automated link activity either.</p></div>
+      <div class="card"><div class="tag2">Engagement</div><h4>Behaviour-Based Segmentation</h4><p>Five engagement tiers driven primarily by click recency rather than opens. Apple Mail Privacy Protection makes opens unreliable, so tiers key on click recency, the stronger behavioural signal.</p></div>
       <div class="card"><div class="tag2">Attribution</div><h4>UTM Infrastructure</h4><p>A standardised tracking structure covering 750+ tagged URLs across 5 platforms, supporting consistent attribution of traffic to its original source, medium and campaign.</p></div>
       <div class="card"><div class="tag2">Hygiene</div><h4>List Hygiene Pipeline</h4><p>MX pre-filtering on inbound leads across a database of roughly 85,000 contacts, with 1,564 orphaned records identified and isolated into dedicated remediation files, plus engagement-based suppression.</p></div>
-      <div class="card"><div class="tag2">Deliverability</div><h4>Email Authentication & Deliverability Diagnosis</h4><p>Diagnosed a deliverability problem at the source: missing DKIM record, SPF missing the sending platform's include, and a poorly-reputed shared IP. Diagnosis and documentation — not claiming the fix, since remediation depended on DNS access outside the role.</p></div>
+      <div class="card"><div class="tag2">Deliverability</div><h4>Email Authentication & Deliverability Diagnosis</h4><p>Diagnosed a deliverability problem at the source: missing DKIM record, SPF missing the sending platform's include, and a poorly-reputed shared IP. Root causes traced and the full fix path documented; the DNS changes themselves sit with the domain owner.</p></div>
     </div>
 
     <div class="diagram-wrap">
       <h4>Behaviour-led lifecycle architecture</h4>
-      <div class="cap">An original illustration of the model described above — not a screenshot of any employer's real data or thresholds.</div>
+      <div class="cap">An original illustration of the model. No employer data shown.</div>
       <svg viewBox="0 0 1000 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left to right diagram: contact acquisition, behaviour collection, qualification engine, then a split into an accelerated track and a nurture track, with a note that behavioural reassessment is continuous">
         <defs>
           <marker id="arrow2" markerWidth="9" markerHeight="9" refX="7" refY="2.5" orient="auto"><path d="M0,0 L7,2.5 L0,5 Z" fill="#5b6058"/></marker>
@@ -322,31 +593,29 @@
     </div>
   </div>
 </section>
-
 <section id="results" class="results">
   <div class="wrap">
     <div class="section-label">Results</div>
-    <h2 style="color:#fff">What changed, with context</h2>
+    <h2 style="color:#fff">What changed</h2>
     <div class="stat-row">
-      <div><div class="stat-num">41</div><div class="stat-label">Contact lists built</div><div class="stat-cap">Scale metric</div></div>
+      <div><div class="stat-num">41</div><div class="stat-label">Contact lists built</div><div class="stat-cap">Segmented by behaviour</div></div>
       <div><div class="stat-num">11</div><div class="stat-label">Lead magnet sequences</div><div class="stat-cap">Built with matching email flows</div></div>
       <div><div class="stat-num">750+</div><div class="stat-label">UTM-tagged URLs</div><div class="stat-cap">Across 5 platforms</div></div>
-      <div><div class="stat-num">216</div><div class="stat-label">Campaigns forensically audited</div><div class="stat-cap">Historical set, see case study</div></div>
+      <div><div class="stat-num">216</div><div class="stat-label">Campaigns forensically audited</div><div class="stat-cap">Basis for the content framework</div></div>
     </div>
 
     <div class="unsub-box">
-      <div class="section-label">Audience Management — Before & After</div>
+      <div class="section-label">Audience Management: Before & After</div>
       <div class="unsub-row">
         <div><div class="unsub-num">0.60%</div><div class="unsub-period">January 2026 &middot; unsubscribe rate</div></div>
         <div class="unsub-arrow">→</div>
         <div><div class="unsub-num">0.23%</div><div class="unsub-period">Summer 2026 &middot; unsubscribe rate</div></div>
       </div>
       <div class="unsub-pct">~62% lower, on a monthly basis</div>
-      <div class="unsub-note">Monthly send volume more than doubled over the same period. This is a correlation I observed, not a claim that higher volume caused the improvement — the list-hygiene and segmentation work above ran across the same window. Spam complaint rate (&lt;0.02%, see proof strip) is reported across the same 91,000+ delivered emails and measurement period.</div>
+      <div class="unsub-note">Monthly send volume more than doubled over the same period, with the list-hygiene and segmentation work above running across the same window. Spam complaints held under 0.02% across the same 91,000+ delivered emails.</div>
     </div>
   </div>
 </section>
-
 <section id="approach" class="philosophy">
   <div class="wrap">
     <div class="section-label">How I Approach Email Marketing</div>
@@ -354,59 +623,38 @@
     <p class="lede">Not every contact needs the same message, cadence or level of urgency. Someone demonstrating high intent needs a relevant, direct path towards conversion. Someone still developing trust needs education and context. My approach is to let behaviour determine the next communication, rather than treating an entire database as one audience.</p>
 
     <div class="microwave-grid">
-      <div class="mw-card"><div class="k">⚡ Accelerated track</div><h4>"The Microwave"</h4><p>High-intent leads who've demonstrated enough engagement that generic educational content makes little sense. Shorter path, more direct communication, accelerated toward conversion.</p></div>
-      <div class="mw-card"><div class="k">🔥 Nurture track</div><h4>"The Oven"</h4><p>Contacts who need weeks or months of education before they have enough trust or urgency. You don't keep opening the door every five minutes asking why they're not ready — you let the process work.</p></div>
+      <div class="mw-card"><div class="k">Accelerated track</div><h4>"The Microwave"</h4><p>High-intent leads who've demonstrated enough engagement that generic educational content makes little sense. Shorter path, more direct communication, accelerated toward conversion.</p></div>
+      <div class="mw-card"><div class="k">Nurture track</div><h4>"The Oven"</h4><p>Contacts who need weeks or months of education before they have enough trust or urgency. You don't keep opening the door every five minutes asking why they're not ready. You let the process work.</p></div>
     </div>
   </div>
 </section>
 
 <section id="skills">
   <div class="wrap">
-    <div class="section-label">Technical Capabilities</div>
-    <h2>Skills & Tools</h2>
-
-    <div class="skills-group">
-      <h4>Strategy</h4>
-      <div class="pill-row">
-        <span class="pill">Email Marketing Strategy</span><span class="pill">Lifecycle Architecture</span>
-        <span class="pill">Lead Scoring & Qualification</span><span class="pill">Audience Segmentation</span>
-        <span class="pill">A/B Testing</span><span class="pill">Re-engagement Strategy</span>
-      </div>
-    </div>
-    <div class="skills-group">
-      <h4>Execution</h4>
-      <div class="pill-row">
-        <span class="pill">Marketing Automation (Brevo)</span><span class="pill">HTML Email Template Editing</span>
-        <span class="pill">Drip & Nurture Sequences</span><span class="pill">List Management & Hygiene</span>
-        <span class="pill">Deliverability Management</span><span class="pill">UTM Tracking & Attribution</span>
-      </div>
-    </div>
-    <div class="skills-group">
-      <h4>Analytics</h4>
-      <div class="pill-row">
-        <span class="pill">Campaign Performance Analysis</span><span class="pill">Engagement Tracking</span>
-        <span class="pill">Metric Interpretation</span>
-      </div>
-    </div>
-    <div class="skills-group">
-      <h4>Primary Platform</h4>
-      <div class="pill-row"><span class="pill primary">Brevo (Sendinblue)</span></div>
-    </div>
+    <div class="section-label">Capabilities</div>
+    <h2>Skills &amp; tools</h2>
+    <div class="skills-group"><h4>Email design &amp; build</h4><div class="pill-row">
+      <span class="pill">Figma &amp; Adobe</span><span class="pill">Mobile-first responsive email</span><span class="pill">Dark-mode design</span><span class="pill">HTML &amp; CSS for email</span><span class="pill">Modular component systems</span><span class="pill">Dynamic content &amp; personalisation</span><span class="pill">Accessibility (contrast, alt text)</span></div></div>
+    <div class="skills-group"><h4>Lifecycle &amp; strategy</h4><div class="pill-row">
+      <span class="pill">Lifecycle architecture</span><span class="pill">Behavioural segmentation</span><span class="pill">Lead scoring</span><span class="pill">Re-engagement &amp; win-back</span><span class="pill">A/B testing</span><span class="pill">Welcome, cart, post-purchase, retention flows</span></div></div>
+    <div class="skills-group"><h4>Operations &amp; analytics</h4><div class="pill-row">
+      <span class="pill">List hygiene</span><span class="pill">Deliverability &amp; authentication</span><span class="pill">UTM tracking &amp; attribution</span><span class="pill">Campaign performance analysis</span><span class="pill">Pre-send QA</span></div></div>
+    <div class="skills-group"><h4>Platforms</h4><div class="pill-row">
+      <span class="pill primary">Brevo: production, 245+ campaigns</span><span class="pill primary">Klaviyo: lifecycle templates with dynamic logic</span></div></div>
   </div>
 </section>
-
 <section id="about">
   <div class="wrap">
     <div class="section-label">About</div>
-    <h2>A different foundation</h2>
+    <h2>Precision, trained in pharmacy</h2>
     <div class="about-grid">
       <div>
-        <p>Before email marketing, I spent about two and a half years in community pharmacy — reading complex, regulated information accurately and turning it into something a patient could act on, under strict compliance standards. I hold an MPharm degree.</p>
-        <p>That background didn't give me email marketing experience. What it gave me is the discipline this work actually depends on: precision with records, comfort with regulated or trust-sensitive information, and patience with a process that has to be correct, not just fast. I bring that directly into lifecycle systems, list hygiene and deliverability work now.</p>
+        <p>Before email marketing, I spent about two and a half years in community pharmacy, reading complex, regulated information accurately and turning it into something a patient could act on, under strict compliance standards. I hold an MPharm degree.</p>
+        <p>That training built the discipline email depends on: precision with records, ease with regulated and trust-sensitive information, and patience with a process that has to be correct, not just fast. I bring it to lifecycle systems, list hygiene and deliverability every day.</p>
       </div>
       <div class="timeline">
         <div class="tl-item"><div class="when">2018 – 2024</div><h4>MPharm</h4><p>Eastern Mediterranean University, Cyprus</p></div>
-        <div class="tl-item"><div class="when">2023 – 2025</div><h4>Community Pharmacy</h4><p>Pharmacy assistant & MPharm placement intern, Famagusta — about 2.5 years</p></div>
+        <div class="tl-item"><div class="when">2023 – 2025</div><h4>Community Pharmacy</h4><p>Pharmacy assistant & MPharm placement intern, Famagusta, about 2.5 years</p></div>
         <div class="tl-item"><div class="when">Jan 2026 – Present</div><h4>Email Marketing Specialist</h4><p>Sole owner of the function, financial advisory company, German-market audience</p></div>
       </div>
     </div>
@@ -416,21 +664,58 @@
 <section id="contact" class="contact">
   <div class="wrap">
     <div class="section-label">Contact</div>
-    <h2>Let's discuss your email marketing needs.</h2>
-    <p>Whether you need someone to build your email infrastructure from scratch, fix a system that's underperforming, or design lifecycle architecture that actually qualifies leads — I'd like to hear what you're working with.</p>
-    <div class="avail">Open to full-time opportunities, freelance projects and consulting engagements involving email marketing strategy, lifecycle systems and marketing automation.</div>
-    <div class="cta-row">
-      <a class="btn btn-primary" href="mailto:kaetooruche@gmail.com?subject=Let%27s%20talk%20about%20your%20email%20system">Start a conversation</a>
-    </div>
-    <div class="contact-links">
-      <a href="mailto:kaetooruche@gmail.com">kaetooruche@gmail.com</a>
-      <a href="https://www.linkedin.com/in/kaeto-oruche" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="assets/Kaeto-Oruche-CV.pdf" download>Download CV</a>
-    </div>
+    <h2>Let's talk about email that feels like your brand.</h2>
+    <p>Open to full-time email design and lifecycle roles where design, build and commercial thinking sit together. Want a walkthrough of any email above, or a view on how I'd approach your customer journey? Get in touch.</p>
+    <div class="cta-row"><a class="btn btn-primary" href="mailto:kaetooruche@gmail.com?subject=Email%20design%20role">Email me</a><a class="btn btn-secondary" href="assets/Kaeto-Oruche-CV.pdf" download>Download CV</a></div>
+    <div class="contact-links"><a href="mailto:kaetooruche@gmail.com">kaetooruche@gmail.com</a><a href="https://www.linkedin.com/in/kaeto-oruche" target="_blank" rel="noopener">LinkedIn</a></div>
   </div>
 </section>
+<footer>Kaeto Oruche · 2026 · The concept emails are independent work, not affiliated with the brand they depict.</footer>
 
-<footer>Kaeto Oruche · 2026</footer>
-
+<script>
+(function(){
+  var DARK_RE=/prefers-color-scheme:\s*dark/;
+  function setDark(frame,on){
+    try{
+      var doc=frame.contentDocument; if(!doc) return;
+      for(var i=0;i<doc.styleSheets.length;i++){
+        var rules; try{rules=doc.styleSheets[i].cssRules}catch(e){continue}
+        for(var j=0;j<rules.length;j++){
+          var r=rules[j];
+          if(r.type===CSSRule.MEDIA_RULE && DARK_RE.test(r.media.mediaText)){
+            if(!r._orig) r._orig=r.media.mediaText;
+            r.media.mediaText = on ? 'all' : r._orig;
+          }
+        }
+      }
+    }catch(e){}
+  }
+  function fit(art){
+    var stage=art.querySelector('.vw-stage'), fr=art.querySelector('.vw-frame');
+    fr.style.transform='none'; fr.style.marginBottom='0';
+    var avail=stage.clientWidth-32, need=fr.offsetWidth;
+    if(need>avail){var s=avail/need; fr.style.transform='scale('+s+')'; fr.style.marginBottom=(-(fr.offsetHeight*(1-s)))+'px';}
+  }
+  function applyFull(ifr,on){
+    try{ ifr.style.height = on ? (ifr.contentDocument.documentElement.scrollHeight+'px') : ''; }catch(e){}
+  }
+  document.querySelectorAll('.smol-case').forEach(function(art){
+    var fr=art.querySelector('.vw-frame'), ifr=fr.querySelector('iframe'), dark=false, full=false;
+    ifr.addEventListener('load',function(){setDark(ifr,dark);if(full)applyFull(ifr,true);fit(art)});
+    art.querySelectorAll('.vw-ctrl button').forEach(function(b){
+      b.addEventListener('click',function(){
+        if(b.dataset.mode){
+          fr.className='vw-frame '+b.dataset.mode;
+          art.querySelectorAll('[data-mode]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+          fit(art); if(full) setTimeout(function(){applyFull(ifr,true);fit(art)},60);
+        } else if(b.dataset.full){ full=!full; b.setAttribute('aria-pressed',full); b.textContent=full?'Show first screen':'Show full email'; applyFull(ifr,full); fit(art);
+        } else { dark=!dark; b.setAttribute('aria-pressed',dark); setDark(ifr,dark); }
+      });
+    });
+    fit(art);
+  });
+  window.addEventListener('resize',function(){document.querySelectorAll('.smol-case').forEach(fit)});
+})();
+</script>
 </body>
 </html>
