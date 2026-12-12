@@ -51,3 +51,11 @@ Owner reversed the "Email Marketing Manager" headline and the wording-as-supplie
 - Summary rewritten for a confident, memorable read rather than a literal picture: it leads with a position ("Retention is a list problem before it is a copy problem"), then states proof points already on the CV. No new claims added.
 - Render check: 1 page A4, Liberation Sans, lowest text edge 795.6 pt (limit 806 pt).
 - Cover letter not yet re-framed to match.
+
+## Update: tailored to the Huzzle JD (evidence-based)
+- Summary now names what the JD asks an owner to do (strategy, flows, copy, reporting) and puts the unsubscribe trajectory (0.6% to 0.2%) up front. Same facts as before.
+- New bullet: three-email, ten-day re-engagement sequence for 481 leads before sales calls (matches the JD's win-back automations). Claims-register status: PARTIALLY VERIFIED, so confirm before interview.
+- First bullet says "strategy to reporting" (JD: ownership of strategy, execution, performance). UTM bullet says "so results can be attributed" (JD: revenue attribution). Weekly CMO reporting wording kept.
+- Merged list-health and deliverability bullets (JD: deliverability, sender reputation) to stay on one page; lifecycle bullet shortened, same facts.
+- Still not claimed: client-facing/account management, multiple accounts, DTC/Shopify/agency, HubSpot, A/B testing, 3+ years, revenue figures, open/click rates.
+- Render check: 1 page A4, Liberation Sans regular/bold/italic, lowest text edge 795.6 pt (limit 806).
