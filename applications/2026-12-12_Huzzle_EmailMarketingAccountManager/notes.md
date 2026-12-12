@@ -92,3 +92,6 @@ The live portfolio (Netlify deploy 6b16b6af0df5650a8a8efa34, uploaded 2026-12-07
 
 ## Update: cover letter aligned with the CV
 Rewritten in the CV tone: opens on the "list problem before a copy problem" hook, leads with the unsubscribe result (about 0.6% to about 0.2%, volume more than doubled, complaints under 0.02%), drops the 85,000-contact count and the Klaviyo "I build those" phrasing. No open or click rates, A/B, revenue or client-facing claims. The agency-side learning line is kept.
+
+## Update: cover letter rewritten so it does not repeat the CV or portfolio
+No unsubscribe stat, no hook line, no DKIM/SPF or MPP detail. New angle: first-30-days plan, plus one anecdote not on the CV (lapsed-segment fatigue, reduced cadence tested; no outcome claimed). Financial-services background framed as fit for FinTech/SaaS clients. Agency-side learning line kept. The 30-day plan is a proposed approach, not a claimed track record.
