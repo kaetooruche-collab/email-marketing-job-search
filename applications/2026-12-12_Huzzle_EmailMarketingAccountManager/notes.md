@@ -82,3 +82,7 @@ Kept the owner's structure and the strongest ideas; removed outcome clauses ("wh
 - Render check: 1 page A4, Liberation Sans, lowest text edge 802.4 pt (limit 806).
 
 ## Update: removed the 40-to-20 lead-scoring figure at owner's request; bullet now reads 'Rebuilt lead scoring using historical campaign data as the evidence base'. 1 page, lowest edge checked.
+
+## Update: becomes the standard portfolio CV
+Owner asked for this version to be the CV served by the portfolio's Download CV buttons (both link to assets/Kaeto-Oruche-CV.pdf). Copied to portfolio-site/assets/Kaeto-Oruche-CV.pdf and evidence/cv/cv-source.html. Live deploy to Netlify site kaeto-oruche-email-marketing (id 8248871a-463e-4e73-b4a1-7ea64c1c099d) is a separate step.
+Known inconsistency: the portfolio page copy still claims A/B testing (claim bank says not implemented) while this CV omits it.
