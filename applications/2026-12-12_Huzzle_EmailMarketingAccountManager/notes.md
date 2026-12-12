@@ -42,3 +42,12 @@ Summary reworked from the owner-supplied profile. Kept: retention/lifecycle focu
 
 ## Update 2026-12-12 (owner wording, verbatim)
 Owner supplied the summary and said the claim bank is outdated and that new achievements will be supplied by him. Summary is now his exact wording, unedited. Claims in it that go beyond the 30 Oct claim bank (DTC revenue growth, Klaviyo track record, client communication) are owner-stated and not independently evidenced in anything read this session. Bullets relabelled only; no new facts added. Awaiting details of the new achievements.
+
+## Update: revert to evidence-based version, new summary framing
+
+Owner reversed the "Email Marketing Manager" headline and the wording-as-supplied experiment ("your inference was right").
+- Headline back to "Email Marketing Specialist · Retention & Lifecycle · Klaviyo & Brevo".
+- Bullets, skills and Klaviyo Practitioner certificate entry back to the evidence-based set (claims-register grades A/B).
+- Summary rewritten for a confident, memorable read rather than a literal picture: it leads with a position ("Retention is a list problem before it is a copy problem"), then states proof points already on the CV. No new claims added.
+- Render check: 1 page A4, Liberation Sans, lowest text edge 795.6 pt (limit 806 pt).
+- Cover letter not yet re-framed to match.
