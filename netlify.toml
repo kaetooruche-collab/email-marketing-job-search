@@ -1,0 +1,4 @@
+# Used when the Netlify site is linked to this GitHub repo (continuous deploy).
+# The portfolio is plain static files: no build step.
+[build]
+  publish = "portfolio-site"
