@@ -2,9 +2,9 @@
 
 Hi Huzzle team,
 
-Retention problems tend to look like copy problems and start as list problems. Running email alone this year, the work that mattered most came before any new copy: cleaning an 85,000-contact database, finding missing DKIM and SPF records, and dropping opens as a segmentation signal, because Apple Mail Privacy Protection inflates them. Click recency became the basis for the engagement tiers instead.
+Retention is a list problem before it is a copy problem. As sole owner of email at a financial advisory company, I cut the monthly unsubscribe rate from about 0.6% to about 0.2% while send volume more than doubled, and spam complaints stayed under 0.02%. Most of that came from the work before any new copy: cleaning the list, tracing a deliverability problem to a missing DKIM record and an SPF record that left out the sending platform, and replacing opens with click recency, because Apple Mail Privacy Protection inflates opens.
 
-I'd start your first account the same way: a week on the last 90 days of sends, the list and the sender reputation before touching a flow. Then the welcome, post-purchase and win-back flows, where subscribers usually leave without anyone noticing. I build those in Klaviyo (I'm Klaviyo Practitioner certified) and I'm just as comfortable in Brevo, so I can work in either.
+I'd start your first account the same way: the last 90 days of sends, the list and the sender reputation, before touching a flow. Then the welcome, post-purchase and win-back flows, where subscribers usually leave without anyone noticing. I know Klaviyo well (I'm Klaviyo Practitioner certified) and work just as comfortably in Brevo, so I can take over either.
 
 The part I'd be learning is the agency side: how your clients work and what they expect from you. I'd rather say that up front.
 
