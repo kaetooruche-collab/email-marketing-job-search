@@ -110,3 +110,10 @@ No claim below has been checked against a Brevo dashboard export, employer refer
 - Use with a qualifier ("in my experience," not as a guaranteed outcome) or omit: the single-document figures (41 lists, 10% engagement uplift, 1,000+ LinkedIn followers, IELTS score) — fine as color, not as headline proof points.
 - Do not claim: n8n, Make.com, Zapier, Klaviyo, Mailchimp, HubSpot hands-on experience. These show up as hard requirements on live jobs (see discovery report) — better to disclose the gap honestly than get caught in a work sample.
 - Unresolved: Türkiye vs. Northern Cyprus location, which gates which payment rails are even checkable.
+
+
+---
+
+## Update 2026-12-12 - Klaviyo (owner-stated, partly evidenced)
+- Owner states he can use Klaviyo very well. Evidence found: Klaviyo Practitioner Certificate credential email (Klaviyo Customer Education, 24 Nov 2026); Klaviyo account SXBdiK holds 8 concept email templates and 1 draft welcome flow, no live sends. Grade B (stated, with certificate); no outcome metrics. Do not attach results to Klaviyo. Supersedes the earlier 'Klaviyo: no demonstrated experience' line for certification and working-ability claims only.
+- The claim bank's A/B-testing ruling (not implemented) still conflicts with the live CV and portfolio, which claim it. Unresolved.

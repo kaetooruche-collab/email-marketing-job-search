@@ -12,7 +12,7 @@ Master for the edit: the live CV at kaeto-oruche-email-marketing.netlify.app (re
 | Copywriting | Transferable (weekly webinar email production, per-group copy); no conversion metrics, no open/click figures used (restricted) |
 | Analyse performance, recommend | Demonstrated (weekly reporting and analysis to the CMO) |
 | Deliverability, list hygiene (nice to have) | Demonstrated (DKIM/SPF audit, 85K list clean, 1,564 orphans) |
-| Klaviyo and/or HubSpot | NOT evidenced - Brevo only. Not claimed. |
+| Klaviyo and/or HubSpot | Klaviyo: owner states strong working ability. Evidence found 2026-12-12: Klaviyo Practitioner Certificate email (24 Nov 2026, Klaviyo Academy); Klaviyo account has 8 concept email templates (6 hand-coded HTML, 2 drag-and-drop) and 1 draft welcome flow, no live campaigns or live flows. CV/letter claim certification and working ability only, no Klaviyo results. HubSpot: not evidenced, not claimed. |
 | 3+ years | NOT met - about 1 year in email (Jan 2026 - present). Dates stated as they are. |
 | Client-facing account management, multiple client accounts | NOT evidenced. Not claimed. |
 | Agency / DTC / SaaS / Shopify | NOT evidenced. Not claimed. |
@@ -26,10 +26,13 @@ Master for the edit: the live CV at kaeto-oruche-email-marketing.netlify.app (re
 - Removed: all A/B testing claims (claim bank says A/B testing has not been implemented; the live CV currently claims it - needs fixing on the live CV and portfolio).
 
 ## Not used, on purpose
-A/B testing, Klaviyo/HubSpot/Shopify familiarity, German proficiency, open/click rates, soft-bounce trend, employer name, any revenue/ROI.
+A/B testing, HubSpot/Shopify familiarity, any Klaviyo campaign results, German proficiency, open/click rates, soft-bounce trend, employer name, any revenue/ROI.
 
 ## Formatting check (CV vs live PDF)
 Fonts (Liberation Sans regular/bold/italic), sizes and line heights match; colours, page size (595.92 x 842.88 pt) and left/top margins match; one page; text is selectable. The HTML source in the repo did not match the live CV, so spacing was re-fitted to the live PDF: every text line sits within 1.5 pt (about 0.5 mm) of the live position, and the lowest line is at 804.6 pt vs 804.0 pt live.
 
 ## Application form
 Not submitted. Needs a Workable apply page; Workable may require a login/verification.
+
+## Update 2026-12-12 (Klaviyo)
+CV now shows Klaviyo in the headline, summary, skills and a Klaviyo Practitioner Certificate line (Education & Certifications). To fit one page: lead-scoring and audit bullets merged, two bullets shortened. Cover letter in cover-letter.md. Credential page itself not opened; verify the link before sending if the form asks for proof.
