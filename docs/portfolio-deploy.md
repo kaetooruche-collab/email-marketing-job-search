@@ -29,3 +29,10 @@ or the site will be replaced by whatever `main` holds. Run the preflight against
 - The preflight finds live files by following references from `index.html` (and pages it loads).
   A file Netlify serves that nothing links to is invisible to it.
 - Product photos in `emails/preview/*.html` are hotlinked from images.smol.com (smol's assets, not ours).
+
+## Copy rules for the page (from portfolio research, 2026-12-12)
+- Lead with the result and the business goal; hiring managers skim.
+- Show decisions, not tool lists or counts of things built. No "Skills & tools" block, no artefact counts as "results".
+- Do not brag about hygiene that is table stakes (mobile-first, alt text, UTMs, "zero broken images").
+- Concept work stays labelled as concept work. Never imply client results.
+- Fewer, deeper case studies beat many thin ones.
