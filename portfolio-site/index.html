@@ -131,6 +131,9 @@
   .unsub-period{font-size:0.8rem;color:#9aa39a}
   .unsub-arrow{font-size:1.6rem;color:var(--gold)}
   .unsub-pct{font-family:'Poppins',sans-serif;font-weight:700;color:var(--gold);margin-top:10px}
+  .src-note{color:var(--muted);font-size:.85rem;margin-top:14px}
+  .src-note a{color:inherit;text-decoration:underline}
+  .card p a{color:inherit;text-decoration:underline}
   .unsub-note{color:#cfd6ce;font-size:0.88rem;margin-top:10px}
 
   /* Skills */
@@ -514,10 +517,14 @@
     <div class="card-grid">
       <div class="card"><div class="tag2">Architecture</div><h4>Lifecycle State Model</h4><p>A mutually exclusive state system where every contact sits in exactly one current state, while sticky history flags track everything they've ever done. A resolver computes state automatically from precedence logic.</p></div>
       <div class="card"><div class="tag2">Qualification</div><h4>Evidence-Led Lead Scoring</h4><p>Redesigned the lead-scoring model following analysis of historical campaign performance. Introduced a dual-gate qualification rule to assess both engagement and intent rather than relying on a single score threshold.</p></div>
-      <div class="card"><div class="tag2">Engagement</div><h4>Behaviour-Based Segmentation</h4><p>Five engagement tiers keyed on click recency, not opens. Apple Mail Privacy Protection makes opens unreliable, so clicks are the stronger signal.</p></div>
-            <div class="card"><div class="tag2">Hygiene</div><h4>List Hygiene Pipeline</h4><p>MX pre-filtering on inbound leads, orphaned records isolated into dedicated remediation files, and engagement-based suppression.</p></div>
-      <div class="card"><div class="tag2">Deliverability</div><h4>Email Authentication & Deliverability Diagnosis</h4><p>Traced a deliverability problem to its source: no DKIM record, SPF missing the sending platform's include, and a poorly reputed shared IP. The fix path is documented for the domain owner, who holds the DNS.</p></div>
+      <div class="card"><div class="tag2">Engagement</div><h4>Behaviour-Based Segmentation</h4><p>Five engagement tiers keyed on click recency, not opens. <a href="https://support.apple.com/guide/iphone/use-mail-privacy-protection-iphf084865c7/ios" target="_blank" rel="noopener">Apple's Mail Privacy Protection</a> hides opens from senders, so clicks are the stronger signal. The tier thresholds are reasoned from structure and not yet tuned on outcome data.</p></div>
+            <div class="card"><div class="tag2">Hygiene</div><h4>List Hygiene Pipeline</h4><p>MX pre-filtering on inbound leads, orphaned records isolated into dedicated remediation files, and engagement-based suppression. From January to August 2026, hard bounces ran at about 0.16% of sends and spam complaints stayed under 0.02% of delivered emails. <a href="https://support.google.com/mail/answer/81126" target="_blank" rel="noopener">Google's guidance</a> is to keep user-reported spam below 0.10%.</p></div>
+      <div class="card"><div class="tag2">Deliverability</div><h4>Sending Authentication Audit</h4><p>Traced a deliverability problem to its source: no DKIM record, SPF missing the sending platform's include, a poorly reputed shared IP, and Yahoo and Microsoft dropping mail. <a href="https://support.google.com/mail/answer/81126" target="_blank" rel="noopener">Gmail's sender guidelines</a> ask for SPF or DKIM from every sender, so this was a delivery risk, not a style issue. The fix path is documented for the domain owner, who holds the DNS.</p></div>
+      <div class="card"><div class="tag2">Operations</div><h4>Weekly Production, Locked Standards</h4><p>The weekly webinar programme runs on a fixed process: invites by audience tier, a post-webinar template stress-tested across cycles from June to September 2026, and an HTML rendering standard I maintain and can fix directly in the template code.</p></div>
+      <div class="card"><div class="tag2">Operations</div><h4>Send Safety</h4><p>Planned multi-list property sends with per-lead exclusions, so no contact receives the wrong campaign. Designed a separate cold-outreach system for investor contacts, in groups, with copy written per group and quality checks before anything is drafted.</p></div>
+      <div class="card"><div class="tag2">Insight</div><h4>List Fatigue</h4><p>Identified list fatigue in a lapsed segment and tested a reduced send cadence for it.</p></div>
     </div>
+    <p class="src-note">Sources: <a href="https://support.apple.com/guide/iphone/use-mail-privacy-protection-iphf084865c7/ios" target="_blank" rel="noopener">Apple, Mail Privacy Protection</a> &middot; <a href="https://support.google.com/mail/answer/81126" target="_blank" rel="noopener">Google, Email sender guidelines</a></p>
 
     <div class="diagram-wrap">
       <h4>Behaviour-led lifecycle architecture</h4>
@@ -591,6 +598,7 @@
       <div class="unsub-pct">~62% lower, on a monthly basis</div>
       <div class="unsub-note">Monthly send volume more than doubled over the same period, with the list-hygiene and segmentation work above running across the same window. Spam complaints held under 0.02% across the same period.</div>
     </div>
+    <p class="unsub-note" style="margin-top:18px">Not yet measurable: conversions and webinar registrations. A registration export is planned, so sends can be read against registrations and not only list health.</p>
   </div>
 </section>
 <section id="approach" class="philosophy">
