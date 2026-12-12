@@ -39,3 +39,6 @@ CV now shows Klaviyo in the headline, summary, skills and a Klaviyo Practitioner
 
 ## Update 2026-12-12 (owner profile summary)
 Summary reworked from the owner-supplied profile. Kept: retention/lifecycle focus, Klaviyo and Brevo, automated flows, copy, metrics to reporting, list health, troubleshooting. Not used (unsupported): "revenue growth for DTC brands", "proven track record" in Klaviyo, "leading client communication across accounts", account-manager title. Bullets relabelled Retention / Lifecycle automations / List health / Troubleshooting. One page; lowest line 795.6 pt of 806.
+
+## Update 2026-12-12 (owner wording, verbatim)
+Owner supplied the summary and said the claim bank is outdated and that new achievements will be supplied by him. Summary is now his exact wording, unedited. Claims in it that go beyond the 30 Oct claim bank (DTC revenue growth, Klaviyo track record, client communication) are owner-stated and not independently evidenced in anything read this session. Bullets relabelled only; no new facts added. Awaiting details of the new achievements.
