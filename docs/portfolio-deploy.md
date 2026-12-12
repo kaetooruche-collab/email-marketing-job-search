@@ -20,10 +20,9 @@ Anything uploaded to Netlify by hand and not saved here is deleted by the next d
 
 ## Linking Netlify to GitHub (one-time, needs the owner)
 Netlify -> the site -> Site configuration -> Build & deploy -> Continuous deployment -> Link repository
--> GitHub -> `kaetooruche-collab/email-marketing-job-search`. Production branch: `main`.
+-> GitHub -> `kaetooruche-collab/email-marketing-job-search`. Production branch: `claude/blissful-turing-awwbgt` (the repo's default branch; there is no `main`).
 Build command: empty. Publish directory: `portfolio-site` (also set in `netlify.toml`).
-The work is on branch `claude/loving-cori-z6ggc6`; it must be merged to `main` before the first git deploy,
-or the site will be replaced by whatever `main` holds. Run the preflight against `main`'s contents first.
+The portfolio work has been fast-forwarded into the default branch, so it already holds the live site. Netlify only rebuilds when `portfolio-site/` or `netlify.toml` changes (see the `ignore` rule).
 
 ## Known limits
 - The preflight finds live files by following references from `index.html` (and pages it loads).
