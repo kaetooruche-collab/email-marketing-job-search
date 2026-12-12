@@ -80,3 +80,5 @@ Kept the owner's structure and the strongest ideas; removed outcome clauses ("wh
 - "structured repeatable campaign calendar", "clearer sales-readiness signals", "more consistent pre-call follow-up", "dependable weekly delivery", "cleaner template rendering": removed, no source. Lead scoring: source says no conversion outcome documented and scoring is disabled in the current webinar build.
 - Kept as purpose-free facts: five-tier click-recency model, three-tier content framework plus content angles, scoring 40 to 20 on historical campaign data, MX pre-filtering and orphan isolation, 3-email 10-day re-engagement, weekly webinar production, UTM across 5 platforms.
 - Render check: 1 page A4, Liberation Sans, lowest text edge 802.4 pt (limit 806).
+
+## Update: removed the 40-to-20 lead-scoring figure at owner's request; bullet now reads 'Rebuilt lead scoring using historical campaign data as the evidence base'. 1 page, lowest edge checked.
