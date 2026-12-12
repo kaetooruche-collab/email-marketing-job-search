@@ -65,3 +65,10 @@ Owner reversed the "Email Marketing Manager" headline and the wording-as-supplie
 - Removed on owner's instruction: CMO reporting (bullet and "Stakeholder Reporting" skill, replaced by "Retention Roadmapping"), and the campaign, email and contact counts (230 campaigns, 91,000+ emails, 85,000 contacts, 216 audited, 200+, 1,564 orphans, 481 leads, 41 lists, 750+ URLs).
 - Kept: rate and outcome facts (unsubscribe 0.6% to 0.2%, spam complaints under 0.02%, lead scoring 40 to 20, 11 lead-magnet sequences).
 - Render check: 1 page A4, Liberation Sans, lowest text edge 795.6 pt (limit 806).
+
+## Update: summary and experience rewritten in one confident tone
+- Summary: owner chose the "list problem before a copy problem" version; applied the tightened variant (Klaviyo certified restored, "Strategic and client-focused" and the duplicate "hands-on" dropped, DTC line softened to "Focused on retention and revenue for DTC brands").
+- Experience: lead-in plus "results I am proudest of" bullets. No counts, no CMO reporting.
+- "Welcome flows" deliberately NOT claimed for the employer: the only welcome automation in the claim bank is on the owner's own venture (RemoteNC), and the Klaviyo welcome flow is a never-live draft. Lead-magnet sequences are described as nurture sequences.
+- "11 lead-magnet sequences" removed: claim bank conflicts (11 built vs 3 live, others designed).
+- Render check: 1 page A4, Liberation Sans, lowest text edge about 799 pt (limit 806).
