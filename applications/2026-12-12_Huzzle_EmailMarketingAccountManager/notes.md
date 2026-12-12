@@ -36,3 +36,6 @@ Not submitted. Needs a Workable apply page; Workable may require a login/verific
 
 ## Update 2026-12-12 (Klaviyo)
 CV now shows Klaviyo in the headline, summary, skills and a Klaviyo Practitioner Certificate line (Education & Certifications). To fit one page: lead-scoring and audit bullets merged, two bullets shortened. Cover letter in cover-letter.md. Credential page itself not opened; verify the link before sending if the form asks for proof.
+
+## Update 2026-12-12 (owner profile summary)
+Summary reworked from the owner-supplied profile. Kept: retention/lifecycle focus, Klaviyo and Brevo, automated flows, copy, metrics to reporting, list health, troubleshooting. Not used (unsupported): "revenue growth for DTC brands", "proven track record" in Klaviyo, "leading client communication across accounts", account-manager title. Bullets relabelled Retention / Lifecycle automations / List health / Troubleshooting. One page; lowest line 795.6 pt of 806.
