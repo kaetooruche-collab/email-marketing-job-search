@@ -72,3 +72,11 @@ Owner reversed the "Email Marketing Manager" headline and the wording-as-supplie
 - "Welcome flows" deliberately NOT claimed for the employer: the only welcome automation in the claim bank is on the owner's own venture (RemoteNC), and the Klaviyo welcome flow is a never-live draft. Lead-magnet sequences are described as nurture sequences.
 - "11 lead-magnet sequences" removed: claim bank conflicts (11 built vs 3 live, others designed).
 - Render check: 1 page A4, Liberation Sans, lowest text edge about 799 pt (limit 806).
+
+## Update: owner's drafted bullets reviewed against the claim bank
+Kept the owner's structure and the strongest ideas; removed outcome clauses ("which led to...") that no source supports.
+- "~67% reduction": removed. Claim bank says 67% is NOT reproduced; export re-count is 62% (monthly, Jan to Aug) or 37% (quarterly); January is a small base, August covers sends to the 26th, cause not documented.
+- "more reliable inbox placement / sender reputation": removed. Source shows a Sept 2026 diagnosis (no DKIM, SPF missing platform include, shared IP graded D, Yahoo and Microsoft dropping mail); no source documents a fix or improved placement. Replaced with the documented symptom.
+- "structured repeatable campaign calendar", "clearer sales-readiness signals", "more consistent pre-call follow-up", "dependable weekly delivery", "cleaner template rendering": removed, no source. Lead scoring: source says no conversion outcome documented and scoring is disabled in the current webinar build.
+- Kept as purpose-free facts: five-tier click-recency model, three-tier content framework plus content angles, scoring 40 to 20 on historical campaign data, MX pre-filtering and orphan isolation, 3-email 10-day re-engagement, weekly webinar production, UTM across 5 platforms.
+- Render check: 1 page A4, Liberation Sans, lowest text edge 802.4 pt (limit 806).
