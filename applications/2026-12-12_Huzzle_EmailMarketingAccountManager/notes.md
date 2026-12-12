@@ -1,0 +1,35 @@
+# Huzzle — Email Marketing Account Manager (Workable)
+
+Job: https://jobs.workable.com/view/uDFcsMqU2eAKwerS2UKKU8/remote-email-marketing-account-manager-in-portugal-at-huzzle
+Full-time independent contractor, remote; listed for Portugal, Argentina, Ireland, Poland (Cyprus not listed - confirm eligibility on the form).
+Master for the edit: the live CV at kaeto-oruche-email-marketing.netlify.app (read 2026-12-12).
+
+## Requirement map (JD -> CV)
+| Requirement | Status |
+|---|---|
+| Automated flows / lifecycle | Demonstrated (lifecycle state model, 41 lists, 11 lead-magnet sequences, nurture/drip) on Brevo |
+| Segmentation, personalization | Demonstrated (segmentation, engagement ladder); personalization not separately evidenced |
+| Copywriting | Transferable (weekly webinar email production, per-group copy); no conversion metrics, no open/click figures used (restricted) |
+| Analyse performance, recommend | Demonstrated (weekly reporting and analysis to the CMO) |
+| Deliverability, list hygiene (nice to have) | Demonstrated (DKIM/SPF audit, 85K list clean, 1,564 orphans) |
+| Klaviyo and/or HubSpot | NOT evidenced - Brevo only. Not claimed. |
+| 3+ years | NOT met - about 1 year in email (Jan 2026 - present). Dates stated as they are. |
+| Client-facing account management, multiple client accounts | NOT evidenced. Not claimed. |
+| Agency / DTC / SaaS / Shopify | NOT evidenced. Not claimed. |
+| Portfolio | Live portfolio URL is on the CV |
+
+## Changes from the live CV
+- Headline: "Email Marketing Specialist · Lifecycle & Retention · Brevo" (was "Email Designer & Lifecycle Specialist · Regulated Industries"). Job title in Experience unchanged.
+- Summary rewritten around lifecycle/nurture, segmentation, copy and CMO reporting; pharmacy line moved out (still in Earlier Experience).
+- Skills: removed A/B Testing; added Email Copywriting, Automated Flows & Nurture Sequences, Stakeholder Reporting.
+- Experience: reordered to lead with flows/lifecycle, added the weekly webinar production + CMO reporting bullet (claim bank C12/C13), merged UTM + HTML bullets.
+- Removed: all A/B testing claims (claim bank says A/B testing has not been implemented; the live CV currently claims it - needs fixing on the live CV and portfolio).
+
+## Not used, on purpose
+A/B testing, Klaviyo/HubSpot/Shopify familiarity, German proficiency, open/click rates, soft-bounce trend, employer name, any revenue/ROI.
+
+## Formatting check (CV vs live PDF)
+Fonts (Liberation Sans regular/bold/italic), sizes and line heights match; colours, page size (595.92 x 842.88 pt) and left/top margins match; one page; text is selectable. The HTML source in the repo did not match the live CV, so spacing was re-fitted to the live PDF: every text line sits within 1.5 pt (about 0.5 mm) of the live position, and the lowest line is at 804.6 pt vs 804.0 pt live.
+
+## Application form
+Not submitted. Needs a Workable apply page; Workable may require a login/verification.
