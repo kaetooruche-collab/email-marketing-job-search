@@ -31,7 +31,7 @@ The portfolio work has been fast-forwarded into the default branch, so it alread
 
 ## Copy rules for the page (from portfolio research, 2026-12-12)
 - Lead with the result and the business goal; hiring managers skim.
-- Show decisions, not tool lists or counts of things built. No "Skills & tools" block, no artefact counts as "results".
+- Show decisions, not padded lists or counts of things built, but do name the platforms and disciplines (Brevo, Klaviyo, HTML email, segmentation, automation): job postings screen on them. No artefact counts as "results". (Updated 2026-12-21: the earlier "no skills and tools block" rule was dropped at the owner's request.)
 - Do not brag about hygiene that is table stakes (mobile-first, alt text, UTMs, "zero broken images").
 - Concept work stays labelled as concept work. Never imply client results.
 - Fewer, deeper case studies beat many thin ones.
