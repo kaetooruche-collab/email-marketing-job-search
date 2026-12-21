@@ -243,6 +243,43 @@
   .sc-more h4:first-of-type{margin-top:4px}
   @media (max-width:700px){.journey,.journey-h{display:none}.map-note{margin-top:14px}.hero-photo{width:76px!important;height:76px!important}.hero .lead{font-size:1rem}.hero h1{margin-bottom:2px}.hero .cta-row{margin-top:18px}.hero .cta-row .btn{flex:1 1 auto;text-align:center}.hero-text .tagline{font-size:1.3rem}.hero .tag-row{display:flex;margin-top:12px}.reel{margin-top:20px}.smol .lead{font-size:1rem}}
   @media (max-width:560px){.sc-detail dl{grid-template-columns:1fr;gap:2px 0}.sc-detail dt{padding-top:10px}.smol-case{padding:18px}.reel img{width:132px}}
+
+  /* ---- Print / Save as PDF layout: one section per page, emails shown whole, nothing cut mid-card ---- */
+  .print-only{display:none}
+  .print-email{position:absolute;left:-10000px;top:0;display:flex;gap:14px;visibility:hidden}
+  @page{size:A4;margin:12mm 12mm 15mm;@bottom-center{content:"kaeto-oruche-email-marketing.netlify.app";font-family:Arial,sans-serif;font-size:9px;color:#777}}
+  @media print{
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    html{scroll-behavior:auto}
+    body{font-size:12.5px;line-height:1.5}
+    .wrap,.wide{max-width:none;padding:0}
+    .wrap p,.wide p{max-width:none}
+    nav,.skip,.cta-row,.hero-links,.next-step,.vw-ctrl,.vw-stage,.sc-links,.map-line,.map-note,.reel-cap,[class*="nl-card"],[id*="nl-card"]{display:none!important}
+    .print-only{display:block;margin:14px 0 0;font-family:'Poppins',Arial,sans-serif;font-size:.95rem;font-weight:600}
+    .print-only a{color:var(--sage-dark);text-decoration:none}
+    .hero{padding-top:0}
+    .reel{display:flex;flex-wrap:wrap;overflow:visible;gap:8px;margin-top:18px;padding:0}
+    .reel a{box-shadow:none}
+    .reel img{width:108px}
+    section#approach,section#work,section#results,section#concept,section#about{break-before:page}
+    section{padding-top:0;padding-bottom:0}
+    h2,h3,h4,.section-label{break-after:avoid}
+    .card,.mw-card,.path-card,.disclose,.j-step,.sys-grid>*,.card-grid>*,.sc-detail dl,.sc-detail h4,.sc-detail h4+*,.print-email,li,figure,table,tr{break-inside:avoid}
+    .journey{display:grid;grid-template-columns:repeat(3,1fr)}
+    .smol-case{break-before:page;border:0;border-radius:0;padding:0;margin:0}
+    .sc-grid{display:block}
+    .sc-detail{position:static}
+    .sc-preview{display:none}
+    .print-email{position:static;visibility:visible;justify-content:center;gap:14px;margin:0 0 14px}
+    .sc-detail dl,.sc-detail p,.sc-detail ul{font-size:.84rem}
+    .sc-detail h4{margin:12px 0 4px}
+    .sc-detail dl{gap:5px 12px}
+    .sc-head{margin-bottom:12px}
+    .pe-col{position:relative;overflow:hidden;border:1px solid #d6d6d6;border-radius:10px;background:#fff;flex:none}
+    .pe-in{position:absolute;left:0;top:0;width:375px;transform-origin:0 0}
+    .pe-in iframe{display:block;border:0;width:375px;background:#fff}
+    .sc-more{display:none}
+  }
 </style>
 </head>
 <body>
@@ -264,6 +301,7 @@
       <a class="btn btn-primary" href="#built">See how I build it</a>
       <a class="btn btn-secondary" href="#concept">See the email work</a>
     </div>
+    <p class="print-only">Live portfolio, with every email open and interactive: <a href="https://kaeto-oruche-email-marketing.netlify.app/">kaeto-oruche-email-marketing.netlify.app</a></p>
     <div class="hero-links"><a href="assets/Kaeto-Oruche-CV.pdf" download>Download CV</a><a href="mailto:kaetooruche@gmail.com?subject=Email%20marketing%20role">Email me</a></div>
     <p class="map-line">The page follows the work in order: <a href="#approach">how I think</a>, <a href="#built">how I build it</a>, <a href="#work">the campaigns it runs</a>, <a href="#results">what changed</a>, then <a href="#concept">what it looks like in the inbox</a>.</p>
     <div class="reel" aria-label="Selected email design: six concept emails for a subscription brand">
@@ -709,6 +747,61 @@
     fit(art);
   });
   window.addEventListener('resize',function(){document.querySelectorAll('.smol-case').forEach(fit)});
+})();
+</script>
+
+<script>
+/* Print layout: builds a two-column "filmstrip" of each full email, split at a clean boundary, so Save as PDF never cuts an email mid-line. */
+(function(){
+  var S=0.66, W=375;
+  function cleanSplit(doc,H){
+    var target=H/2, best=null, bestD=1e9, rects=[];
+    var all=doc.body.getElementsByTagName('*');
+    for(var i=0;i<all.length;i++){
+      var e=all[i], leaf=!e.children.length || e.tagName==='IMG';
+      if(!leaf) continue;
+      var r=e.getBoundingClientRect(); if(r.height<2) continue;
+      rects.push([r.top+doc.defaultView.pageYOffset, r.bottom+doc.defaultView.pageYOffset]);
+    }
+    var cands=[]; for(var j=0;j<rects.length;j++){cands.push(rects[j][1]);}
+    for(var k=0;k<cands.length;k++){
+      var b=cands[k]+1; if(Math.abs(b-target)>380) continue;
+      var clean=true; for(var m=0;m<rects.length;m++){ if(rects[m][0]<b-1 && rects[m][1]>b+1){clean=false;break;} }
+      if(clean && Math.abs(b-target)<bestD){best=b;bestD=Math.abs(b-target);}
+    }
+    return Math.round(best||target);
+  }
+  function screenify(doc){
+    /* In print, 'only screen' rules (the mobile layout) stop matching; make them apply so the PDF shows the 375px mobile email. */
+    try{ for(var i=0;i<doc.styleSheets.length;i++){ var rules; try{rules=doc.styleSheets[i].cssRules}catch(e){continue}
+      for(var j=0;j<rules.length;j++){ var r=rules[j];
+        if(r.type===CSSRule.MEDIA_RULE && /screen/.test(r.media.mediaText) && !/prefers-color-scheme/.test(r.media.mediaText)){ r.media.mediaText=r.media.mediaText.replace(/only\s+screen/g,'all').replace(/\bscreen\b/g,'all'); } } } }catch(e){}
+  }
+  function mk(src,title){
+    var col=document.createElement('div'); col.className='pe-col'; col.style.width=(W*S)+'px';
+    var f=document.createElement('iframe'); f.src=src; f.title=title; f.setAttribute('aria-hidden','true'); f.tabIndex=-1; f.width=W;
+    var inn=document.createElement('div'); inn.className='pe-in'; inn.appendChild(f); col.appendChild(inn); return {col:col,f:f,inn:inn};
+  }
+  function build(art){
+    var src=art.querySelector('.vw-frame iframe').getAttribute('src');
+    var holder=document.createElement('div'); holder.className='print-email'; holder.setAttribute('aria-hidden','true');
+    var a=mk(src,'Print copy, first part'), b=mk(src,'Print copy, second part');
+    holder.appendChild(a.col); holder.appendChild(b.col);
+    art.querySelector('.sc-grid').parentNode.insertBefore(holder,art.querySelector('.sc-grid'));
+    b.f.addEventListener('load',function(){ try{screenify(b.f.contentDocument)}catch(e){} });
+    a.f.addEventListener('load',function(){
+      try{
+        var doc=a.f.contentDocument; screenify(doc); var H=doc.documentElement.scrollHeight, cut=cleanSplit(doc,H);
+        a.f.style.height=H+'px'; b.f.style.height=H+'px';
+        a.inn.style.transform='scale('+S+')';
+        b.inn.style.transform='translateY('+(-cut*S)+'px) scale('+S+')';
+        a.col.style.height=(cut*S)+'px'; b.col.style.height=((H-cut)*S)+'px';
+        var h=Math.max(cut,H-cut)*S; a.col.style.height=h+'px'; b.col.style.height=h+'px';
+      }catch(e){}
+    });
+  }
+  function go(){document.querySelectorAll('.smol-case').forEach(build)}
+  window.addEventListener('load',function(){ (window.requestIdleCallback||function(f){setTimeout(f,800)})(go); });
 })();
 </script>
 </body>
